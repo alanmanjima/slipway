@@ -1,0 +1,38 @@
+# Secrets and local configuration. Never commit these.
+.env
+.env.*
+!.env.mainnet.example
+.circle/
+recovery_file*
+*.pem
+*.key
+*.keystore
+
+# Dependencies
+node_modules/
+
+# Build output and caches
+/dist/
+/build/
+/out/
+/cache/
+contracts/out/
+contracts/cache/
+broadcast/
+.vercel/
+*.tsbuildinfo
+
+# Vendored Solidity library (install with: forge install foundry-rs/forge-std)
+/lib/
+
+# Local runtime logs and tooling
+console.jsonl
+traces.jsonl
+*.log
+.DS_Store
+.agents/
+.compass/
+
+# Agent memory and platform deployment metadata (contains local paths and wallet ids)
+AGENTS.md
+contracts/contract-metadata/
